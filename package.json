@@ -41,5 +41,10 @@
 		"typescript": "^6.0.2",
 		"typescript-eslint": "^8.58.1",
 		"vite": "^8.0.7"
+	},
+	"dependencies": {
+		"@fontsource/ibm-plex-mono": "^5.2.7",
+		"@fontsource/playfair-display": "^5.2.8",
+		"@fontsource/source-sans-3": "^5.2.9"
 	}
 }

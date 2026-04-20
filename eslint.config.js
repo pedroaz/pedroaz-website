@@ -42,7 +42,7 @@ export default defineConfig(
 		rules: {}
 	},
 	{
-		files: ['src/lib/components/ui/**/*.svelte'],
+		files: ['src/lib/components/**/*.svelte'],
 		rules: {
 			'svelte/no-navigation-without-resolve': 'off'
 		}
