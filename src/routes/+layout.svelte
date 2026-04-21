@@ -6,7 +6,7 @@
 	import '@fontsource/source-sans-3/600.css';
 	import '@fontsource/ibm-plex-mono/500.css';
 	import './layout.css';
-	import favicon from '$lib/assets/favicon.svg';
+	import favicon from '$lib/assets/favicon.ico';
 
 	let { children } = $props();
 </script>

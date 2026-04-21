@@ -3,6 +3,7 @@ export type ProfileLink = {
 	href: string;
 	description: string;
 	external?: boolean;
+	icon?: string;
 };
 
 export type Stat = {
@@ -11,10 +12,15 @@ export type Stat = {
 	detail: string;
 };
 
-export type Highlight = {
+export type FocusArea = {
 	title: string;
 	description: string;
 	meta: string;
+};
+
+export type SkillGroup = {
+	title: string;
+	items: string[];
 };
 
 export type ResumeEntry = {
@@ -25,107 +31,167 @@ export type ResumeEntry = {
 	highlights: string[];
 };
 
+export type WritingTopic = {
+	title: string;
+	description: string;
+	anchor: string;
+};
+
 export const profile = {
 	name: 'Pedro Azevedo',
-	title: 'Engineering manager in Berlin',
+	title: 'Engineering Manager',
 	intro:
-		'I build calm, high-trust engineering organizations that ship with clarity. My work sits at the intersection of delivery, team design, and product thinking.',
+		'Engineering manager with a strong technical foundation in distributed systems and cloud-native architecture.',
 	subIntro:
-		'This site is a compact record of how I lead, what I have built with teams, and where to find the work that lives beyond a resume.',
+		'I scale teams, connect business context to technical execution, and prefer clear systems over noisy process. This site is intentionally simple: key links first, a concise record of experience, and the opinions I am shaping around software development and AI usage.',
 	location: 'Berlin, Germany',
+	email: 'pedro.azvm@gmail.com',
 	availability:
-		'Open to thoughtful conversations about engineering leadership, product-minded teams, and scaling healthy execution.',
+		'Open to thoughtful conversations about engineering leadership, distributed systems, product delivery, and how teams can use AI without losing judgment.',
 	links: [
 		{
-			label: 'CV',
-			href: '#cv',
-			description: 'A structured view of experience, scope, and delivery highlights.'
+			label: 'Download CV',
+			href: '/pedro-azevedo-cv.pdf',
+			description: 'Full experience, education, certifications, and delivery highlights.'
 		},
 		{
 			label: 'LinkedIn',
-			href: 'https://www.linkedin.com/',
-			description: 'Professional profile, network, and current context.',
-			external: true
+			href: 'https://www.linkedin.com/in/pedro-azevedo-627ab8b2/',
+			description: 'Professional background, current role, and network.',
+			external: true,
+			icon: 'linkedin'
 		},
 		{
 			label: 'GitHub',
-			href: 'https://github.com/',
-			description: 'Code, experiments, and the technical side of the story.',
-			external: true
+			href: 'https://github.com/pedroaz',
+			description: 'Code, side projects, and the more technical side of the story.',
+			external: true,
+			icon: 'github'
 		},
 		{
 			label: 'Email',
-			href: 'mailto:hello@example.com',
+			href: 'mailto:pedro.azvm@gmail.com',
 			description: 'The most direct way to reach me for a conversation.',
 			external: true
 		}
 	] satisfies ProfileLink[],
 	stats: [
-		{
+		{ 
 			value: '10+',
 			label: 'Years in software',
-			detail: 'From engineering execution to people and delivery leadership.'
+			detail: 'From implementation and architecture to engineering management.'
+		},
+		{ 
+			value: '70/30',
+			label: 'Is my ideal role split',
+			detail: 'Being able to focus on project delivery with a hands-on approach, while still being able to grow the team.'
 		},
 		{
-			value: 'Berlin',
-			label: 'Home base',
-			detail: 'Working across distributed teams with strong written communication.'
-		},
-		{
-			value: '3',
-			label: 'Leadership themes',
-			detail: 'Clarity, trust, and sustainable execution.'
+			value: 'Lead Projects',
+			label: 'Enterprise-level applications',
+			detail: 'From greenfield projects to legacy modernization at global scale.'
 		}
 	] satisfies Stat[],
-	highlights: [
+	focusAreas: [
 		{
-			title: 'Delivery with calm systems',
+			title: 'Technical depth that supports management',
 			description:
-				'I prefer repeatable operating models over heroics: clear priorities, explicit ownership, and sensible technical tradeoffs.',
+				'I come from hands-on work in distributed systems, cloud-native architecture, ERP modernization, and high-traffic applications. That helps me stay credible in technical decisions without managing through heroics.',
+			meta: 'Architecture'
+		},
+		{
+			title: 'Leadership centered on predictable delivery',
+			description:
+				'I like operating models that make priorities explicit, reduce cross-functional ambiguity, and let teams ship high-impact work with less friction.',
 			meta: 'Execution'
 		},
 		{
-			title: 'Engineering management with product empathy',
+			title: 'People development as a force multiplier',
 			description:
-				'I work closely with product and design to turn ambiguity into sequences teams can actually deliver without burning out.',
-			meta: 'Cross-functional leadership'
+				'I care about onboarding, mentorship, internal development programs, and communication habits that help good engineers grow into durable teams.',
+			meta: 'Team design'
+		}
+	] satisfies FocusArea[],
+	principles: [
+		'Give engineers context before asking for speed.',
+		'Prefer explicit tradeoffs over vague ambition.',
+		'Use process to reduce friction, not to perform control.',
+		'Adopt AI where it improves leverage, but keep ownership with humans.'
+	],
+	skillGroups: [
+		{
+			title: 'Backend',
+			items: ['C#', 'NodeJS', 'Python', 'C++', 'Java', 'Microservices', 'DDD']
 		},
 		{
-			title: 'Teams that write, learn, and improve',
-			description:
-				'I care about decision quality, documentation, and feedback loops that make good engineering culture durable.',
-			meta: 'Org design'
+			title: 'Frontend',
+			items: ['NextJS', 'Angular', 'SvelteKit', 'React', 'TypeScript']
+		},
+		{
+			title: 'Cloud & Infrastructure',
+			items: ['Azure', 'AWS', 'Docker', 'Terraform', 'Ansible', 'GitHub Actions', 'CI/CD']
+		},
+		{
+			title: 'Management',
+			items: [
+				'Engineering Leadership',
+				'Hiring',
+				'Stakeholder Management',
+				'Technical Mentorship',
+				'Strategic Planning'
+			]
 		}
-	] satisfies Highlight[],
-	principles: [
-		'Give teams context before pressure.',
-		'Prefer operational clarity over process theater.',
-		'Keep quality visible in planning, not only in retrospectives.'
-	],
+	] satisfies SkillGroup[],
 	resume: [
 		{
-			period: 'Recent years',
+			period: 'Jan 2025 - Present',
 			role: 'Engineering Manager',
-			company: 'Product and platform organizations',
+			company: 'Berlin Bytes',
 			summary:
-				'Led engineers through roadmap delivery, team growth, and better operating discipline across product-facing work.',
+				'Scaling multidisciplinary teams while leading greenfield integrations and coordinating business and technical stakeholders around predictable delivery.',
 			highlights: [
-				'Supported planning and execution across multiple streams of work.',
-				'Improved team communication, prioritization, and engineering health.',
-				'Balanced immediate delivery needs with longer-term technical quality.'
+				'Structured hiring and onboarding processes to support team growth.',
+				'Led end-to-end delivery of greenfield integration projects for a global web platform.',
+				'Championed internal development programs to improve retention and capability.'
 			]
 		},
 		{
-			period: 'Before management',
-			role: 'Software Engineer',
-			company: 'Web and product teams',
+			period: 'Jun 2023 - Jan 2025',
+			role: 'Senior Software Engineer',
+			company: 'Berlin Bytes',
 			summary:
-				'Built product features directly, worked across the stack, and developed a strong instinct for pragmatic delivery.',
+				'Built high-throughput distributed systems with C# and Azure while modernizing legacy ERP applications and supporting engineering quality through mentorship and reviews.',
 			highlights: [
-				'Shipped product work in close collaboration with design and product partners.',
-				'Contributed to frontend architecture and maintainable developer workflows.',
-				'Carried technical context upward into planning and prioritization.'
+				'Developed distributed systems for demanding product environments.',
+				'Improved performance and maintainability in legacy systems.',
+				'Provided technical mentorship and code reviews across the codebase.'
+			]
+		},
+		{
+			period: 'Apr 2019 - Jun 2023',
+			role: 'Delivery Architect / Software Developer',
+			company: 'Capgemini (RDI Software)',
+			summary:
+				'Worked across backend, frontend, and infrastructure concerns in a microservices and DDD environment, later guiding architecture discussions and introducing a subject matter expert model.',
+			highlights: [
+				'Guided architectural discussions across backend, frontend, and infrastructure teams.',
+				'Created an SME framework to decentralize knowledge and empower developers.',
+				'Built tooling that automated repetitive internal tasks and saved engineering hours.'
 			]
 		}
-	] satisfies ResumeEntry[]
+	] satisfies ResumeEntry[],
+	writingTopics: [
+		{
+			title: 'How I think software teams should work',
+			description:
+				'Notes on engineering management, technical decision-making, delivery systems, and building trust without adding unnecessary process.',
+			anchor: 'software-development'
+		},
+		{
+			title: 'How I think teams should use AI',
+			description:
+				'An opinionated space for how AI can improve leverage in software organizations while preserving technical judgment, accountability, and product quality.',
+			anchor: 'ai-usage'
+		}
+	]
 };
