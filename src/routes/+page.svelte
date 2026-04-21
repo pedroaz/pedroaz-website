@@ -1,8 +1,5 @@
 <script lang="ts">
 	import EditorialSection from '$lib/components/editorial-section.svelte';
-	import LinkCard from '$lib/components/link-card.svelte';
-	import ResumeEntry from '$lib/components/resume-entry.svelte';
-	import SectionLabel from '$lib/components/section-label.svelte';
 	import StatBlock from '$lib/components/stat-block.svelte';
 	import { profile } from '$lib/content/profile.js';
 	import { Button } from '$lib/components/ui/button/index.js';
@@ -23,7 +20,10 @@
 </svelte:head>
 
 <div class="paper-surface min-h-screen">
-	<header class="sticky top-0 z-20 border-b border-border/80 bg-background/88 backdrop-blur-md">
+	<header
+		id="top"
+		class="sticky top-0 z-20 border-b border-border/80 bg-background/88 backdrop-blur-md"
+	>
 		<div class="container-editorial py-4 md:py-5">
 			<div class="flex flex-col gap-4 md:flex-row md:items-center md:justify-between">
 				<div>
@@ -36,18 +36,19 @@
 					aria-label="Primary"
 					class="flex flex-wrap items-center gap-3 text-sm tracking-[0.05em] text-muted-foreground md:justify-end"
 				>
-					<a href="#links" class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground"
-						>Links</a
+					<a href="#stack" class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground"
+						>Tech Stack</a
 					>
 					<a
-						href="#experience"
-						class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground">Experience</a
+						href="#software-development"
+						class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground"
+						>Software Development</a
 					>
-					<a href="#opinions" class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground"
-						>Opinions</a
+					<a href="#ai-usage" class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground"
+						>AI Usage</a
 					>
-					<a href="#contact" class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground"
-						>Contact</a
+					<a href="#tools" class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground"
+						>Tools</a
 					>
 					<Button href="/pedro-azevedo-cv.pdf" target="_blank" rel="noopener" size="sm">CV</Button>
 				</nav>
@@ -115,28 +116,28 @@
 
 					<aside class="rounded-[1.5rem] border border-border bg-card/90 p-6 shadow-sm md:p-8">
 						<div class="small-caps text-accent">This site</div>
-						<h2 class="mt-4 text-3xl leading-tight md:text-[2.4rem]">
-							Main links first. Opinions anchored for later.
-						</h2>
+						<h2 class="mt-4 text-3xl leading-tight md:text-[2.4rem]">Is about me</h2>
 						<p class="mt-5 text-base text-muted-foreground">
-							The homepage is intentionally compact: your core links, a concise experience snapshot,
-							and a stable place for future writing about software development and AI usage.
+							Just an overview of who I am, how I like to work and what I value when it comes to
+							software development.
 						</p>
 
 						<div class="mt-8 space-y-3 border-t border-border pt-6 text-sm text-muted-foreground">
 							<div class="flex items-start justify-between gap-4">
-								<span>Focus</span>
+								<span>Role</span>
+								<span class="text-right text-foreground">Hands-on Engineering Manager</span>
+							</div>
+							<div class="flex items-start justify-between gap-4">
+								<span>Strong in</span>
 								<span class="text-right text-foreground"
-									>Engineering leadership with technical depth</span
+									>Leading teams and technical excellence</span
 								>
 							</div>
 							<div class="flex items-start justify-between gap-4">
-								<span>Based in</span>
-								<span class="text-right text-foreground">Berlin, Germany</span>
-							</div>
-							<div class="flex items-start justify-between gap-4">
-								<span>Writing themes</span>
-								<span class="text-right text-foreground">Software development and AI usage</span>
+								<span>Enjoys</span>
+								<span class="text-right text-foreground"
+									>Consulting, architecture and mentoring</span
+								>
 							</div>
 						</div>
 					</aside>
@@ -151,20 +152,32 @@
 		</section>
 
 		<EditorialSection
-			id="links"
-			label="Main Links"
-			title="The first thing here should be useful."
-			lede="These are the primary destinations: CV, LinkedIn, GitHub, and a direct way to reach me."
-			contentClass="grid gap-6 md:grid-cols-2"
+			id="stack"
+			label="Tech Stack"
+			title="Technologies I work with daily."
+			lede="A practical overview of the tools and platforms I use to design, build, and deliver software systems."
+			contentClass="space-y-10"
 		>
-			{#each profile.links as link (link.label)}
-				<LinkCard {link} />
+			{#each profile.skillGroups as group (group.title)}
+				<article>
+					<div class="small-caps text-accent">{group.title}</div>
+					<p class="mt-3 text-base text-muted-foreground">{group.description}</p>
+					<ul class="mt-5 flex flex-wrap gap-2">
+						{#each group.items as item (item)}
+							<li
+								class="rounded-full border border-border bg-muted/60 px-4 py-2 text-sm text-foreground/85"
+							>
+								{item}
+							</li>
+						{/each}
+					</ul>
+				</article>
 			{/each}
 		</EditorialSection>
 
 		<EditorialSection
-			id="about"
-			label="Profile"
+			id="software-development"
+			label="Software Development"
 			title="Engineering management backed by hands-on technical work."
 			lede="The CV points to a path from implementation and architecture into engineering leadership, with a strong preference for pragmatic systems and clear communication."
 			contentClass="grid gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:items-start"
@@ -201,91 +214,51 @@
 		</EditorialSection>
 
 		<EditorialSection
-			id="experience"
-			label="Experience"
-			title="A concise snapshot of the recent path."
-			lede="This is not the full CV. It is the shortest version of the work history that explains the current profile."
-			contentClass="space-y-6"
+			id="ai-usage"
+			label="AI Usage"
+			title="How I think about AI in software development."
+			lede="An opinionated space for how AI can improve leverage in software organizations while preserving technical judgment, accountability, and product quality."
+			contentClass="grid gap-6 md:grid-cols-2"
 		>
-			{#each profile.resume as entry (entry.period + entry.role)}
-				<ResumeEntry {entry} />
+			{#each profile.aiTopics as topic (topic.anchor)}
+				<article id={topic.anchor} class="rounded-xl border border-border bg-card p-8 shadow-sm">
+					<div class="small-caps text-accent">AI Usage</div>
+					<h3 class="mt-4 text-2xl leading-tight">{topic.title}</h3>
+					<p class="mt-4 text-base text-muted-foreground">{topic.description}</p>
+				</article>
 			{/each}
 		</EditorialSection>
 
 		<EditorialSection
-			id="skills"
-			label="Skills"
-			title="Broad range, but organized around delivery."
-			lede="The stack changes. The value is usually in connecting systems, people, and decisions well enough to ship reliably."
-			contentClass="grid gap-6 md:grid-cols-2"
+			id="tools"
+			label="Tools"
+			title="The stack behind the stack."
+			lede="The tools and environment I use daily to design, develop, and deliver software."
+			contentClass="space-y-10"
 		>
-			{#each profile.skillGroups as group (group.title)}
-				<article class="rounded-xl border border-border bg-card p-7 shadow-sm">
-					<div class="small-caps text-accent">{group.title}</div>
+			{#each profile.toolGroups as group (group.category)}
+				<article>
+					<div class="small-caps text-accent">{group.category}</div>
 					<ul class="mt-5 flex flex-wrap gap-2">
 						{#each group.items as item (item)}
 							<li
-								class="rounded-full border border-border bg-muted/60 px-3 py-1.5 text-sm text-foreground/85"
+								class="rounded-full border border-border bg-muted/60 px-4 py-2 text-sm text-foreground/85"
 							>
 								{item}
 							</li>
 						{/each}
 					</ul>
+					{#if group.insight}
+						<p class="mt-4 text-base text-muted-foreground">{group.insight}</p>
+					{/if}
 				</article>
 			{/each}
 		</EditorialSection>
 
-		<EditorialSection
-			id="opinions"
-			label="Opinions"
-			title="Anchors for the writing that will matter later."
-			lede="You said the site should eventually hold your opinions on software development and AI usage. This section gives those ideas a clear home now, without pretending the essays already exist."
-			contentClass="grid gap-6 md:grid-cols-2"
-		>
-			{#each profile.writingTopics as topic (topic.anchor)}
-				<article id={topic.anchor} class="rounded-xl border border-border bg-card p-8 shadow-sm">
-					<div class="small-caps text-accent">Future writing</div>
-					<h3 class="mt-4 text-2xl leading-tight">{topic.title}</h3>
-					<p class="mt-4 text-base text-muted-foreground">{topic.description}</p>
-					<a href="#contact" class="mt-6 inline-flex text-sm tracking-[0.06em] text-accent">
-						Discuss this direction
-					</a>
-				</article>
-			{/each}
-		</EditorialSection>
-
-		<section id="contact" class="section-shell pt-12">
-			<div class="container-reading">
-				<div
-					class="rounded-[1.75rem] border border-border bg-card px-8 py-12 shadow-md md:px-12 md:py-16"
-				>
-					<SectionLabel label="Contact" />
-					<div class="grid gap-8 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
-						<div>
-							<h2 class="text-4xl leading-[1.1] md:text-5xl">
-								A simple ending point for the important conversations.
-							</h2>
-							<p class="mt-6 text-lg text-muted-foreground md:text-xl">
-								{profile.availability}
-							</p>
-						</div>
-
-						<div class="flex flex-col gap-4 lg:items-start lg:justify-end">
-							<Button href={`mailto:${profile.email}`} size="lg">Email me</Button>
-							<Button href="#links" variant="ghost" size="lg">Back to links</Button>
-						</div>
-					</div>
-				</div>
+		<div class="container-editorial py-12">
+			<div class="flex justify-center">
+				<Button onclick={() => window.scrollTo(0, 0)} variant="ghost" size="sm">Back to top</Button>
 			</div>
-		</section>
-	</main>
-
-	<footer class="container-editorial py-10">
-		<div
-			class="flex flex-col gap-4 border-t border-border pt-6 text-sm text-muted-foreground md:flex-row md:items-center md:justify-between"
-		>
-			<p>Built with SvelteKit as a compact home for links, experience, and future writing.</p>
-			<p class="small-caps text-accent">Berlin • Engineering Management • Distributed Systems</p>
 		</div>
-	</footer>
+	</main>
 </div>

@@ -1,11 +1,3 @@
-export type ProfileLink = {
-	label: string;
-	href: string;
-	description: string;
-	external?: boolean;
-	icon?: string;
-};
-
 export type Stat = {
 	value: string;
 	label: string;
@@ -20,6 +12,7 @@ export type FocusArea = {
 
 export type SkillGroup = {
 	title: string;
+	description: string;
 	items: string[];
 };
 
@@ -37,6 +30,12 @@ export type WritingTopic = {
 	anchor: string;
 };
 
+export type ToolGroup = {
+	category: string;
+	items: string[];
+	insight?: string;
+};
+
 export const profile = {
 	name: 'Pedro Azevedo',
 	title: 'Engineering Manager',
@@ -48,43 +47,17 @@ export const profile = {
 	email: 'pedro.azvm@gmail.com',
 	availability:
 		'Open to thoughtful conversations about engineering leadership, distributed systems, product delivery, and how teams can use AI without losing judgment.',
-	links: [
-		{
-			label: 'Download CV',
-			href: '/pedro-azevedo-cv.pdf',
-			description: 'Full experience, education, certifications, and delivery highlights.'
-		},
-		{
-			label: 'LinkedIn',
-			href: 'https://www.linkedin.com/in/pedro-azevedo-627ab8b2/',
-			description: 'Professional background, current role, and network.',
-			external: true,
-			icon: 'linkedin'
-		},
-		{
-			label: 'GitHub',
-			href: 'https://github.com/pedroaz',
-			description: 'Code, side projects, and the more technical side of the story.',
-			external: true,
-			icon: 'github'
-		},
-		{
-			label: 'Email',
-			href: 'mailto:pedro.azvm@gmail.com',
-			description: 'The most direct way to reach me for a conversation.',
-			external: true
-		}
-	] satisfies ProfileLink[],
 	stats: [
-		{ 
+		{
 			value: '10+',
 			label: 'Years in software',
 			detail: 'From implementation and architecture to engineering management.'
 		},
-		{ 
+		{
 			value: '70/30',
 			label: 'Is my ideal role split',
-			detail: 'Being able to focus on project delivery with a hands-on approach, while still being able to grow the team.'
+			detail:
+				'Being able to focus on project delivery with a hands-on approach, while still being able to grow the team.'
 		},
 		{
 			value: 'Lead Projects',
@@ -120,26 +93,22 @@ export const profile = {
 	],
 	skillGroups: [
 		{
-			title: 'Backend',
+			title: 'Back-end',
+			description:
+				'Building reliable services and distributed systems that handle high throughput and complex business logic.',
 			items: ['C#', 'NodeJS', 'Python', 'C++', 'Java', 'Microservices', 'DDD']
 		},
 		{
-			title: 'Frontend',
+			title: 'Front-end',
+			description:
+				'Creating responsive, accessible interfaces that bridge user needs with back-end capabilities.',
 			items: ['NextJS', 'Angular', 'SvelteKit', 'React', 'TypeScript']
 		},
 		{
-			title: 'Cloud & Infrastructure',
+			title: 'Infrastructure',
+			description:
+				'Designing and automating cloud-native environments that scale with product demands.',
 			items: ['Azure', 'AWS', 'Docker', 'Terraform', 'Ansible', 'GitHub Actions', 'CI/CD']
-		},
-		{
-			title: 'Management',
-			items: [
-				'Engineering Leadership',
-				'Hiring',
-				'Stakeholder Management',
-				'Technical Mentorship',
-				'Strategic Planning'
-			]
 		}
 	] satisfies SkillGroup[],
 	resume: [
@@ -193,5 +162,30 @@ export const profile = {
 				'An opinionated space for how AI can improve leverage in software organizations while preserving technical judgment, accountability, and product quality.',
 			anchor: 'ai-usage'
 		}
-	]
+	],
+	aiTopics: [
+		{
+			title: 'How I think teams should use AI',
+			description:
+				'An opinionated space for how AI can improve leverage in software organizations while preserving technical judgment, accountability, and product quality.',
+			anchor: 'ai-usage'
+		}
+	] satisfies WritingTopic[],
+	toolGroups: [
+		{
+			category: 'Editors',
+			items: ['VS Code', 'Neovim', 'Zed'],
+			insight: 'Edit this to explain why you prefer these editors.'
+		},
+		{
+			category: 'AI Tools',
+			items: ['OpenCode', 'Cursor', 'Copilot'],
+			insight: 'Edit this to explain your AI tool choices and workflow.'
+		},
+		{
+			category: 'Workflow',
+			items: ['Git', 'Terminal', 'tmux'],
+			insight: 'Edit this to explain your development workflow and tools.'
+		}
+	] satisfies ToolGroup[]
 };
