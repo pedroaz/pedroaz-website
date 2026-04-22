@@ -218,15 +218,23 @@
 			label="AI Usage"
 			title="AI in software development, my opinions:"
 			lede="Being one of the main topics, I could not skip sharing my thoughts."
-			contentClass="grid gap-6 md:grid-cols-2"
+			contentClass=""
 		>
-			{#each profile.aiTopics as topic (topic.anchor)}
-				<article id={topic.anchor} class="rounded-xl border border-border bg-card p-8 shadow-sm">
-					<div class="small-caps text-accent">AI Usage</div>
-					<h3 class="mt-4 text-2xl leading-tight">{topic.title}</h3>
-					<p class="mt-4 text-base text-muted-foreground">{topic.description}</p>
-				</article>
-			{/each}
+			<div class="rounded-xl border border-border bg-card p-8 shadow-sm md:p-10">
+				<p class="text-lg text-muted-foreground md:text-xl">
+					{profile.aiIntro}
+				</p>
+
+				<div class="mt-10 grid gap-6 md:grid-cols-3">
+					{#each profile.aiTopics as topic (topic.title)}
+						<article class="border-t border-accent pt-5">
+							<div class="small-caps text-accent">{topic.meta}</div>
+							<h3 class="mt-4 text-xl leading-tight">{topic.title}</h3>
+							<p class="mt-3 text-base text-muted-foreground">{topic.description}</p>
+						</article>
+					{/each}
+				</div>
+			</div>
 		</EditorialSection>
 
 		<EditorialSection

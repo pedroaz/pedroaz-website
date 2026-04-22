@@ -30,6 +30,12 @@ export type WritingTopic = {
 	anchor: string;
 };
 
+export type DiscussionPoint = {
+	title: string;
+	description: string;
+	meta: string;
+};
+
 export type ToolGroup = {
 	category: string;
 	items: string[];
@@ -81,7 +87,7 @@ export const profile = {
 		{
 			title: 'A good development team should always be striving to get better at how they work',
 			description:
-				'Creating an environment where the tech team in a company is pushed to improve themselves is essencial for a Tech company.',
+				'Creating an environment where the tech team in a company is pushed to improve themselves is essential for a Tech company.',
 			meta: 'Growth'
 		}
 	] satisfies FocusArea[],
@@ -95,7 +101,7 @@ export const profile = {
 		{
 			title: 'Back-end',
 			description:
-				'Building backend is one of the areas I enjoy the most. Defining clear ubiquitous language and bounded contexts and developing sense of ownership from the delivery team are essencial to me. Developing a strong structure for the system to be easily adaptable to change and growth is something I prioritize from the start.',
+				'Building backend is one of the areas I enjoy the most. Defining clear ubiquitous language and bounded contexts and developing sense of ownership from the delivery team are essential to me. Developing a strong structure for the system to be easily adaptable to change and growth is something I prioritize from the start.',
 			items: ['C#', 'NodeJS', 'Python', 'C++', 'Java', 'Microservices', 'DDD']
 		},
 		{
@@ -107,33 +113,52 @@ export const profile = {
 		{
 			title: 'Infrastructure',
 			description:
-				'In an age of rapid development due to AI, creating a structure where code can be easily and safely deployed to production is more important than ever. Providing the application security guardrails and having strong observability are essencial skills.',
+				'In an age of rapid development due to AI, creating a structure where code can be easily and safely deployed to production is more important than ever. Providing the application security guardrails and having strong observability are essential skills.',
 			items: ['Azure', 'AWS', 'Docker', 'Terraform', 'Ansible', 'GitHub Actions', 'CI/CD']
 		}
 	] satisfies SkillGroup[],
+	aiIntro:
+		'Agent workflows can outpace non-assisted workflows. It is our responsability to find ways to direct this high velocity torwards actually good software being delivered, matchin the product goals.',
 	aiTopics: [
 		{
-			title: 'How I think teams should use AI',
+			title: 'Secuirty, code quality, testing, automations, observability and documentation.',
 			description:
-				'An opinionated space for how AI can improve leverage in software organizations while preserving technical judgment, accountability, and product quality.',
-			anchor: 'ai-usage'
+				'Having these items in place is essential if the code output is higher.',
+			meta: 'Strong Software Development Foundations'
+		},
+		{
+			title: 'Providing the correct context for the AI to make good decisions,',
+			description:
+				'The AI can be a great assistant, but it needs the correct context to make good decisions. Providing the right information about the product, the users, and the business goals is essential to get good output.',
+			meta: 'Business Context is Key'
+		},
+		{
+			title: 'Understanding of Agentic Workflows and Guardrails',
+			description:
+				'Utilizing the correct models, tools, agent and sub-agents archtectures, hosting. There are fundamental items to use AI in a responsible manner.',
+			meta: 'AI governance'
 		}
-	] satisfies WritingTopic[],
+	] satisfies DiscussionPoint[],
 	toolGroups: [
 		{
-			category: 'Editors',
-			items: ['VS Code', 'Neovim', 'Zed'],
-			insight: 'Edit this to explain why you prefer these editors.'
+			category: 'Code Output',
+			items: ['OpenCode', 'VS Code', 'AI Transcription Tool'],
+			insight: 'These tools provide me a rapid development loop, allowing me to switch between projects and context with ease.'
 		},
 		{
-			category: 'AI Tools',
-			items: ['OpenCode', 'Cursor', 'Copilot'],
-			insight: 'Edit this to explain your AI tool choices and workflow.'
+			category: 'Agentic Development',
+			items: ['Agents / Sub-Agents', 'Skills / Commands', 'Auto Evolving Skills', 'Sandbox Environments'],
+			insight: 'Creating structured harness for the agents to operate save time and allows for more async development'
 		},
 		{
-			category: 'Workflow',
-			items: ['Git', 'Terminal', 'tmux'],
-			insight: 'Edit this to explain your development workflow and tools.'
-		}
+			category: 'Models',
+			items: ['GPT-4', 'MiniMax 2.7', 'Claude Ops'],
+			insight: 'Being able to use a different range of models for specialized situations is essential to get good output and optimize costs.'
+		},
+		{
+			category: 'MCPs',
+			items: ['Playwright', 'Atlassian', 'Figma', 'Azure'],
+			insight: 'Having a strong MCP setup can sometimes be beneficial to explore scenarios fater'
+		},
 	] satisfies ToolGroup[]
 };
