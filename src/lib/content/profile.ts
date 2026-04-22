@@ -101,33 +101,33 @@ export const profile = {
 		{
 			title: 'Back-end',
 			description:
-				'Building backend is one of the areas I enjoy the most. Defining clear ubiquitous language and bounded contexts and developing sense of ownership from the delivery team are essential to me. Developing a strong structure for the system to be easily adaptable to change and growth is something I prioritize from the start.',
+				'Building the back-end is one of the areas I enjoy the most. Defining a clear ubiquitous language and bounded contexts and developing a sense of ownership from the delivery team are essential to me. Developing a strong structure for the system to be easily adaptable to change and growth is something I prioritize from the start.',
 			items: ['C#', 'NodeJS', 'Python', 'C++', 'Java', 'Microservices', 'DDD']
 		},
 		{
 			title: 'Front-end',
 			description:
-				"When it comes to frontend, my priorities go beyond 'creating a responsive layout'. Creating strong project structure and processes and tests using tools like Playwright and Maestro are often essential to ensure maintainability and scalability.",
+				"When it comes to frontend, my priorities go beyond 'creating a responsive layout'. Creating a strong project structure, processes and tests using tools like Playwright and Maestro are often essential to ensure maintainability and scalability.",
 			items: ['NextJS', 'Angular', 'SvelteKit', 'React Native', 'Playwright', 'Maestro']
 		},
 		{
 			title: 'Infrastructure',
 			description:
-				'In an age of rapid development due to AI, creating a structure where code can be easily and safely deployed to production is more important than ever. Providing the application security guardrails and having strong observability are essential skills.',
+				'In an age of rapid development due to AI, creating a structure where code can be easily and safely deployed to production is more important than ever. Providing application security guardrails and having strong observability are essential skills.',
 			items: ['Azure', 'AWS', 'Docker', 'Terraform', 'Ansible', 'GitHub Actions', 'CI/CD']
 		}
 	] satisfies SkillGroup[],
 	aiIntro:
-		'Agent workflows can outpace non-assisted workflows. It is our responsability to find ways to direct this high velocity torwards actually good software being delivered, matchin the product goals.',
+		'Agent workflows can outpace non-assisted workflows. It is our responsibility to find ways to direct this high velocity towards actually good software being delivered, matching the product goals.',
 	aiTopics: [
 		{
-			title: 'Secuirty, code quality, testing, automations, observability and documentation.',
+			title: 'Security, code quality, testing, automations, observability and documentation',
 			description:
 				'Having these items in place is essential if the code output is higher.',
 			meta: 'Strong Software Development Foundations'
 		},
 		{
-			title: 'Providing the correct context for the AI to make good decisions,',
+			title: 'Providing the correct context for the AI to make good decisions',
 			description:
 				'The AI can be a great assistant, but it needs the correct context to make good decisions. Providing the right information about the product, the users, and the business goals is essential to get good output.',
 			meta: 'Business Context is Key'
@@ -135,7 +135,7 @@ export const profile = {
 		{
 			title: 'Understanding of Agentic Workflows and Guardrails',
 			description:
-				'Utilizing the correct models, tools, agent and sub-agents archtectures, hosting. There are fundamental items to use AI in a responsible manner.',
+				'Utilizing the correct models, tools, agent and sub-agent architectures, and hosting. These are fundamental items to use AI in a responsible manner.',
 			meta: 'AI governance'
 		}
 	] satisfies DiscussionPoint[],
@@ -148,7 +148,7 @@ export const profile = {
 		{
 			category: 'Agentic Development',
 			items: ['Agents / Sub-Agents', 'Skills / Commands', 'Auto Evolving Skills', 'Sandbox Environments'],
-			insight: 'Creating structured harness for the agents to operate save time and allows for more async development'
+			insight: 'Creating a structured harness for the agents to operate saves time and allows for more async development.'
 		},
 		{
 			category: 'Models',
@@ -158,7 +158,7 @@ export const profile = {
 		{
 			category: 'MCPs',
 			items: ['Playwright', 'Atlassian', 'Figma', 'Azure'],
-			insight: 'Having a strong MCP setup can sometimes be beneficial to explore scenarios fater'
+			insight: 'Having a strong MCP setup can sometimes be beneficial to explore scenarios faster.'
 		},
 	] satisfies ToolGroup[]
 };

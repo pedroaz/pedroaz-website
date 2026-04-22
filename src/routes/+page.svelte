@@ -115,7 +115,7 @@
 					</div>
 
 					<aside class="rounded-[1.5rem] border border-border bg-card/90 p-6 shadow-sm md:p-8">
-						<div class="small-caps text-accent">This website site</div>
+						<div class="small-caps text-accent">This website</div>
 						<h2 class="mt-4 text-3xl leading-tight md:text-[2.4rem]">Is about me</h2>
 						<p class="mt-5 text-base text-muted-foreground">
 							Just an overview of who I am, how I like to work and what I value when it comes to
@@ -179,14 +179,14 @@
 			id="software-development"
 			label="Software Development"
 			title="Engineering management backed by hands-on technical work."
-			lede="Software gets built by people, for people. The tools that we use and the processes keep changing, but the fundamentals is always there. My leading style is into creating ownership by the delivery teams and providing them with the right setup to do their best work. Being by providing techinical foundations, removing blockers or navigating complex business logic."
+			lede="Software gets built by people, for people. The tools that we use and the processes keep changing, but the fundamentals are always there. My leadership style focuses on creating ownership within the delivery teams and providing them with the right setup to do their best work. Whether by providing technical foundations, removing blockers, or navigating complex business logic."
 			contentClass="grid gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:items-start"
 		>
 			<div class="rounded-xl border border-border bg-card p-8 shadow-sm md:p-10">
 				<p class="text-lg text-muted-foreground md:text-xl">
-					I work best on environments where the team has autonomy to make decisions and my voice can
-					be on of many in the room. Providing strong business insights and bridging the gap between
-					tech, business and customers is something I excel.
+					I work best in environments where the team has autonomy to make decisions and my voice can
+					be one of many in the room. Providing strong business insights and bridging the gap between
+					tech, business and customers is something I excel at.
 				</p>
 
 				<div class="mt-10 grid gap-6 md:grid-cols-3">
