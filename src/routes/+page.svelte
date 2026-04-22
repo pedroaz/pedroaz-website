@@ -37,7 +37,7 @@
 					class="flex flex-wrap items-center gap-3 text-sm tracking-[0.05em] text-muted-foreground md:justify-end"
 				>
 					<a href="#stack" class="rounded-full px-3 py-1.5 hover:bg-muted hover:text-foreground"
-						>Tech Stack</a
+						>My Tech Stack</a
 					>
 					<a
 						href="#software-development"
@@ -115,7 +115,7 @@
 					</div>
 
 					<aside class="rounded-[1.5rem] border border-border bg-card/90 p-6 shadow-sm md:p-8">
-						<div class="small-caps text-accent">This site</div>
+						<div class="small-caps text-accent">This website site</div>
 						<h2 class="mt-4 text-3xl leading-tight md:text-[2.4rem]">Is about me</h2>
 						<p class="mt-5 text-base text-muted-foreground">
 							Just an overview of who I am, how I like to work and what I value when it comes to
@@ -125,7 +125,7 @@
 						<div class="mt-8 space-y-3 border-t border-border pt-6 text-sm text-muted-foreground">
 							<div class="flex items-start justify-between gap-4">
 								<span>Role</span>
-								<span class="text-right text-foreground">Hands-on Engineering Manager</span>
+								<span class="text-right text-foreground">Engineering Manager</span>
 							</div>
 							<div class="flex items-start justify-between gap-4">
 								<span>Strong in</span>
@@ -136,7 +136,7 @@
 							<div class="flex items-start justify-between gap-4">
 								<span>Enjoys</span>
 								<span class="text-right text-foreground"
-									>Consulting, architecture and mentoring</span
+									>Consulting roles and creating strong development culture</span
 								>
 							</div>
 						</div>
@@ -153,7 +153,7 @@
 
 		<EditorialSection
 			id="stack"
-			label="Tech Stack"
+			label="My Tech Stack"
 			title="Technologies I work with daily."
 			lede="A practical overview of the tools and platforms I use to design, build, and deliver software systems."
 			contentClass="space-y-10"
@@ -179,14 +179,14 @@
 			id="software-development"
 			label="Software Development"
 			title="Engineering management backed by hands-on technical work."
-			lede="The CV points to a path from implementation and architecture into engineering leadership, with a strong preference for pragmatic systems and clear communication."
+			lede="Software gets built by people, for people. The tools that we use and the processes keep changing, but the fundamentals is always there. My leading style is into creating ownership by the delivery teams and providing them with the right setup to do their best work. Being by providing techinical foundations, removing blockers or navigating complex business logic."
 			contentClass="grid gap-8 lg:grid-cols-[1.25fr_0.75fr] lg:items-start"
 		>
 			<div class="rounded-xl border border-border bg-card p-8 shadow-sm md:p-10">
 				<p class="text-lg text-muted-foreground md:text-xl">
-					I work best where engineering leadership needs to bridge business requirements, delivery
-					reality, and technical depth. The throughline in my experience is not a specific stack,
-					but the ability to make complex work clearer for teams and stakeholders.
+					I work best on environments where the team has autonomy to make decisions and my voice can
+					be on of many in the room. Providing strong business insights and bridging the gap between
+					tech, business and customers is something I excel.
 				</p>
 
 				<div class="mt-10 grid gap-6 md:grid-cols-3">
@@ -216,8 +216,8 @@
 		<EditorialSection
 			id="ai-usage"
 			label="AI Usage"
-			title="How I think about AI in software development."
-			lede="An opinionated space for how AI can improve leverage in software organizations while preserving technical judgment, accountability, and product quality."
+			title="AI in software development, my opinions:"
+			lede="Being one of the main topics, I could not skip sharing my thoughts."
 			contentClass="grid gap-6 md:grid-cols-2"
 		>
 			{#each profile.aiTopics as topic (topic.anchor)}

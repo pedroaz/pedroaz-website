@@ -57,7 +57,7 @@ export const profile = {
 			value: '70/30',
 			label: 'Is my ideal role split',
 			detail:
-				'Being able to focus on project delivery with a hands-on approach, while still being able to grow the team.'
+				'Being able to focus on project delivery and use project context to grow the team.'
 		},
 		{
 			value: 'Lead Projects',
@@ -67,102 +67,50 @@ export const profile = {
 	] satisfies Stat[],
 	focusAreas: [
 		{
-			title: 'Technical depth that supports management',
+			title: 'If the team understands the product, they can make good technical decisions',
 			description:
-				'I come from hands-on work in distributed systems, cloud-native architecture, ERP modernization, and high-traffic applications. That helps me stay credible in technical decisions without managing through heroics.',
-			meta: 'Architecture'
+				'It does not matter the domain, creating a strong connection between the delivery team and the product is what allows them to make good technical decisions and have ownership of the work.',
+			meta: 'Ownership and Product Mindset'
 		},
 		{
-			title: 'Leadership centered on predictable delivery',
+			title: 'Spending time creating strong foundations is cheaper than firefighting',
 			description:
-				'I like operating models that make priorities explicit, reduce cross-functional ambiguity, and let teams ship high-impact work with less friction.',
-			meta: 'Execution'
+				'Having processes in place for testing, security, observability, automations and clear architecture is what allows teams to move fast without losing quality or sleep.',
+			meta: 'Technical Excellence'
 		},
 		{
-			title: 'People development as a force multiplier',
+			title: 'A good development team should always be striving to get better at how they work',
 			description:
-				'I care about onboarding, mentorship, internal development programs, and communication habits that help good engineers grow into durable teams.',
-			meta: 'Team design'
+				'Creating an environment where the tech team in a company is pushed to improve themselves is essencial for a Tech company.',
+			meta: 'Growth'
 		}
 	] satisfies FocusArea[],
 	principles: [
-		'Give engineers context before asking for speed.',
-		'Prefer explicit tradeoffs over vague ambition.',
-		'Use process to reduce friction, not to perform control.',
-		'Adopt AI where it improves leverage, but keep ownership with humans.'
+		'Ownership of developed product.',
+		'Automations and Guardrails save time in the long run.',
+		'Design systems that are adaptable to business needs.',
+		'Constant growth.'
 	],
 	skillGroups: [
 		{
 			title: 'Back-end',
 			description:
-				'Building reliable services and distributed systems that handle high throughput and complex business logic.',
+				'Building backend is one of the areas I enjoy the most. Defining clear ubiquitous language and bounded contexts and developing sense of ownership from the delivery team are essencial to me. Developing a strong structure for the system to be easily adaptable to change and growth is something I prioritize from the start.',
 			items: ['C#', 'NodeJS', 'Python', 'C++', 'Java', 'Microservices', 'DDD']
 		},
 		{
 			title: 'Front-end',
 			description:
-				'Creating responsive, accessible interfaces that bridge user needs with back-end capabilities.',
-			items: ['NextJS', 'Angular', 'SvelteKit', 'React', 'TypeScript']
+				"When it comes to frontend, my priorities go beyond 'creating a responsive layout'. Creating strong project structure and processes and tests using tools like Playwright and Maestro are often essential to ensure maintainability and scalability.",
+			items: ['NextJS', 'Angular', 'SvelteKit', 'React Native', 'Playwright', 'Maestro']
 		},
 		{
 			title: 'Infrastructure',
 			description:
-				'Designing and automating cloud-native environments that scale with product demands.',
+				'In an age of rapid development due to AI, creating a structure where code can be easily and safely deployed to production is more important than ever. Providing the application security guardrails and having strong observability are essencial skills.',
 			items: ['Azure', 'AWS', 'Docker', 'Terraform', 'Ansible', 'GitHub Actions', 'CI/CD']
 		}
 	] satisfies SkillGroup[],
-	resume: [
-		{
-			period: 'Jan 2025 - Present',
-			role: 'Engineering Manager',
-			company: 'Berlin Bytes',
-			summary:
-				'Scaling multidisciplinary teams while leading greenfield integrations and coordinating business and technical stakeholders around predictable delivery.',
-			highlights: [
-				'Structured hiring and onboarding processes to support team growth.',
-				'Led end-to-end delivery of greenfield integration projects for a global web platform.',
-				'Championed internal development programs to improve retention and capability.'
-			]
-		},
-		{
-			period: 'Jun 2023 - Jan 2025',
-			role: 'Senior Software Engineer',
-			company: 'Berlin Bytes',
-			summary:
-				'Built high-throughput distributed systems with C# and Azure while modernizing legacy ERP applications and supporting engineering quality through mentorship and reviews.',
-			highlights: [
-				'Developed distributed systems for demanding product environments.',
-				'Improved performance and maintainability in legacy systems.',
-				'Provided technical mentorship and code reviews across the codebase.'
-			]
-		},
-		{
-			period: 'Apr 2019 - Jun 2023',
-			role: 'Delivery Architect / Software Developer',
-			company: 'Capgemini (RDI Software)',
-			summary:
-				'Worked across backend, frontend, and infrastructure concerns in a microservices and DDD environment, later guiding architecture discussions and introducing a subject matter expert model.',
-			highlights: [
-				'Guided architectural discussions across backend, frontend, and infrastructure teams.',
-				'Created an SME framework to decentralize knowledge and empower developers.',
-				'Built tooling that automated repetitive internal tasks and saved engineering hours.'
-			]
-		}
-	] satisfies ResumeEntry[],
-	writingTopics: [
-		{
-			title: 'How I think software teams should work',
-			description:
-				'Notes on engineering management, technical decision-making, delivery systems, and building trust without adding unnecessary process.',
-			anchor: 'software-development'
-		},
-		{
-			title: 'How I think teams should use AI',
-			description:
-				'An opinionated space for how AI can improve leverage in software organizations while preserving technical judgment, accountability, and product quality.',
-			anchor: 'ai-usage'
-		}
-	],
 	aiTopics: [
 		{
 			title: 'How I think teams should use AI',
